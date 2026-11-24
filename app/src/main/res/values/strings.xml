@@ -18,4 +18,9 @@
     <string name="home_search_title">Pesquisar…</string>
     <string name="home_main_txt">Conheça os freelancers \nda semana!</string>
     <string name="home_more_btn">Veja Mais!</string>
+
+<!--    Login-->
+    <string name="login_app_name">AgenFREE</string>
+    <string name="login_text">É aqui aonde o cliente Agenda, e o Free resolve!</string>
+    <string name="login_forgot_password">Esqueci a senha!</string>
 </resources>

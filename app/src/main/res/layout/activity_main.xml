@@ -4,6 +4,7 @@
     xmlns:app="http://schemas.android.com/apk/res-auto"
     xmlns:tools="http://schemas.android.com/tools"
     android:id="@+id/drawer_layout"
+    android:background="@color/white"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
     tools:context=".MainActivity">
@@ -103,8 +104,12 @@
         <com.google.android.material.card.MaterialCardView
             android:layout_width="0dp"
             android:layout_height="wrap_content"
-            android:layout_margin="55dp"
-            app:cardCornerRadius="24dp"
+
+            android:layout_marginLeft="80dp"
+            android:layout_marginRight="80dp"
+            android:layout_marginBottom="35dp"
+
+            app:cardCornerRadius="44dp"
             app:cardElevation="8dp"
             app:strokeWidth="0dp"
             app:layout_constraintBottom_toBottomOf="parent"
@@ -117,9 +122,11 @@
                 android:layout_width="match_parent"
                 android:layout_height="match_parent"
                 android:layout_gravity="center"
-                android:background="#A3A3A3"
+                android:background="@color/white"
                 app:menu="@menu/bottom_navigation_menu"
-                app:labelVisibilityMode="unlabeled"/>
+                app:labelVisibilityMode="unlabeled"
+                app:itemIconSize="40dp"
+                app:itemActiveIndicatorStyle="@style/BottomNavigationActiveIndicator"/>
 
         </com.google.android.material.card.MaterialCardView>
 

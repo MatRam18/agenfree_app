@@ -29,15 +29,15 @@ public class Login extends AppCompatActivity {
 //        Todo esse pedaço funciona para os botões
 //        No confirm, ele muda a variável definida no AppData e sai da tela
 //        E no Logon ele muda para tela de logon e fecha a tela atual, imposibilitando do usuário retornar
-        binding.confirmBtn.setOnClickListener(v -> {
-            AppData.getInstance().fakeToken = true;
-            finish();
-        });
-
-        binding.logonBtn.setOnClickListener(v -> {
-            Intent intent = new Intent(Login.this, Logon.class);
-            startActivity(intent);
-            finish();
-        });
+//        binding.confirmBtn.setOnClickListener(v -> {
+//            AppData.getInstance().fakeToken = true;
+//            finish();
+//        });
+//
+//        binding.logonBtn.setOnClickListener(v -> {
+//            Intent intent = new Intent(Login.this, Logon.class);
+//            startActivity(intent);
+//            finish();
+//        });
     }
 }

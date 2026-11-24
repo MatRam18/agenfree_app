@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="BottomNavigationActiveIndicator">
+        <item name="android:color">#C9C9C9</item>
+        <item name="android:width">60dp</item>
+        <item name="android:height">60dp</item>
+        <item name="shapeAppearance">@style/CircularShape</item>
+    </style>
+
+    <style name="CircularShape">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">50%</item>
+    </style>
+</resources>
