@@ -8,8 +8,14 @@
     <string name="dummy_button">Dummy Button</string>
     <string name="dummy_content">Fullscreen\nContent</string>
     <string name="btn_service_details">Ver Detalhes do Serviço</string>
-    <string name="search_title">PESQUISA</string>
     <string name="service_details_title">DETALHES DO SERVIÇO</string>
     <string name="btn_go_to_confirmation">Ir para Confirmação</string>
     <string name="confirm_title">CONFIRMAR?</string>
+
+<!--    Home-->
+    <string name="home_welcome_text">Bem vindo,</string>
+    <string name="home_welcome_message">Aqui você encontra os melhores serviços da sua região!</string>
+    <string name="home_search_title">Pesquisar…</string>
+    <string name="home_main_txt">Conheça os freelancers \nda semana!</string>
+    <string name="home_more_btn">Veja Mais!</string>
 </resources>

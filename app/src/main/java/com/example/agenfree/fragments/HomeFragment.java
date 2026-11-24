@@ -51,7 +51,7 @@ public class HomeFragment extends Fragment {
 
         binding = FragmentHomeBinding.inflate(inflater, container, false);
 
-        binding.SeachBtn.setOnClickListener(v -> {
+        binding.searchBarCard.setOnClickListener(v -> {
             Intent intent = new Intent(requireContext(), Search.class);
             startActivity(intent);
         });

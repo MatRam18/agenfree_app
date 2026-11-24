@@ -65,12 +65,11 @@ public class MainActivity extends AppCompatActivity {
     // Configuração do menu lateral
     private void initDrawer() {
 
-        setSupportActionBar(binding.toolbar);
+        binding.btnMenu.setOnClickListener(v -> binding.drawerLayout.openDrawer(GravityCompat.START));
 
         toggle = new ActionBarDrawerToggle(
                 this,
                 binding.drawerLayout,
-                binding.toolbar,
                 R.string.drawer_open,
                 R.string.drawer_close
         );
