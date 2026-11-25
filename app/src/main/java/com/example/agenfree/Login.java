@@ -34,10 +34,11 @@ public class Login extends AppCompatActivity {
 //            finish();
 //        });
 //
-//        binding.logonBtn.setOnClickListener(v -> {
-//            Intent intent = new Intent(Login.this, Logon.class);
-//            startActivity(intent);
-//            finish();
-//        });
+        binding.loginBtn.setOnClickListener(v -> {
+            Intent intent = new Intent(Login.this, MainActivity.class);
+            AppData.getInstance().fakeToken = true;
+            startActivity(intent);
+            finish();
+        });
     }
 }

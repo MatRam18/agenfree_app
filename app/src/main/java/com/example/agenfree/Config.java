@@ -2,7 +2,6 @@ package com.example.agenfree;
 
 import android.content.Intent;
 import android.os.Bundle;
-import android.content.Intent;
 import androidx.appcompat.app.AppCompatActivity;
 import androidx.core.graphics.Insets;
 import androidx.core.view.ViewCompat;
@@ -41,10 +40,11 @@ public class Config extends AppCompatActivity {
 
 //        Realizar o log out
         binding.logoutBtn.setOnClickListener(v -> {
-            if (AppData.getInstance().fakeToken == true) {
-                AppData.getInstance().fakeToken = false;
-                finish();
-            }
+            Intent intent = new Intent(Config.this, FirstAccess.class);
+            intent.setFlags(Intent.FLAG_ACTIVITY_NEW_TASK | Intent.FLAG_ACTIVITY_CLEAR_TASK);
+            AppData.getInstance().fakeToken = false;
+            startActivity(intent);
+            finish();
         });
     }
 }

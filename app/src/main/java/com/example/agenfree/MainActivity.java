@@ -32,6 +32,12 @@ public class MainActivity extends AppCompatActivity {
         initNavigations();
         initDrawer();
 
+        if(AppData.getInstance().fakeToken == false){
+            Intent intent = new Intent(MainActivity.this, FirstAccess.class);
+            startActivity(intent);
+            finish();
+        }
+
         // Clica no perfil do usuário e muda de Activity
         binding.profileBtn.setOnClickListener(v -> {
 

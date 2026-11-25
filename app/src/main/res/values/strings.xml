@@ -12,15 +12,26 @@
     <string name="btn_go_to_confirmation">Ir para Confirmação</string>
     <string name="confirm_title">CONFIRMAR?</string>
 
-<!--    Home-->
+    <!--    Home-->
     <string name="home_welcome_text">Bem vindo,</string>
     <string name="home_welcome_message">Aqui você encontra os melhores serviços da sua região!</string>
     <string name="home_search_title">Pesquisar…</string>
     <string name="home_main_txt">Conheça os freelancers \nda semana!</string>
     <string name="home_more_btn">Veja Mais!</string>
 
-<!--    Login-->
+    <!--    Login-->
     <string name="login_app_name">AgenFREE</string>
     <string name="login_text">É aqui aonde o cliente Agenda, e o Free resolve!</string>
     <string name="login_forgot_password">Esqueci a senha!</string>
+    <string name="login_button_txt">Login</string>
+    <string name="login_other_login">Acesse com uma conta usando:</string>
+
+    <!--    First Access -->
+    <string name="calendar_f">F</string>
+    <string name="first_access_title_agen">Agen</string>
+    <string name="first_access_title_free">FREE</string>
+    <string name="first_access_has_account">Possui uma conta?</string>
+    <string name="first_access_login">login</string>
+    <string name="first_access_first_time">Primeiro acesso?</string>
+    <string name="first_access_register">cadastre-se</string>
 </resources>
