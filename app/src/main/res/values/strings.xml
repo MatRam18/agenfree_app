@@ -3,6 +3,7 @@
     <!-- TODO: Remove or change this placeholder text -->
     <string name="hello_blank_fragment">Hello blank fragment</string>
 
+    <!--    Geral-->
     <string name="drawer_open">Abrir menu</string>
     <string name="drawer_close">Fechar menu</string>
     <string name="dummy_button">Dummy Button</string>
@@ -11,6 +12,9 @@
     <string name="service_details_title">DETALHES DO SERVIÇO</string>
     <string name="btn_go_to_confirmation">Ir para Confirmação</string>
     <string name="confirm_title">CONFIRMAR?</string>
+
+    <string name="geral_title_agen">Agen</string>
+    <string name="geral_title_free">FREE</string>
 
     <!--    Home-->
     <string name="home_welcome_text">Bem vindo,</string>
@@ -27,9 +31,6 @@
     <string name="login_other_login">Acesse com uma conta usando:</string>
 
     <!--    First Access -->
-    <string name="calendar_f">F</string>
-    <string name="first_access_title_agen">Agen</string>
-    <string name="first_access_title_free">FREE</string>
     <string name="first_access_has_account">Possui uma conta?</string>
     <string name="first_access_login">login</string>
     <string name="first_access_first_time">Primeiro acesso?</string>

@@ -35,14 +35,31 @@
                 android:orientation="vertical">
 
 <!--            Titulo-->
-                <TextView
-                    android:layout_width="match_parent"
+                <LinearLayout
+                    android:id="@+id/titleLayout"
+                    android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:text="@string/login_app_name"
-                    android:textAlignment="center"
-                    android:textSize="60sp"
+                    android:layout_gravity="center_horizontal"
                     android:layout_marginTop="40dp"
-                    android:textColor="@color/white"/>
+                    android:orientation="horizontal">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/geral_title_agen"
+                        android:textColor="@color/white"
+                        android:textSize="60sp"
+                        android:textStyle="italic" />
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/geral_title_free"
+                        android:textColor="@color/white"
+                        android:textSize="60sp"
+                        android:textStyle="bold|italic" />
+
+                </LinearLayout>
 
 <!--            Texto-->
                 <TextView

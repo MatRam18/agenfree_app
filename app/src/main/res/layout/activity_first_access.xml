@@ -8,7 +8,7 @@
     android:background="@color/white"
     tools:context=".FirstAccess">
 
-    <!-- Header Section (Dark Blue/Purple Gradient Top Area) -->
+<!-- Topo com gradiant -->
     <androidx.constraintlayout.widget.ConstraintLayout
         android:id="@+id/headerLayout"
         android:layout_width="match_parent"
@@ -19,7 +19,7 @@
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toTopOf="parent">
 
-        <!-- Calendar Icon Graphic Container -->
+<!--    Icone do agenfree -->
         <androidx.constraintlayout.widget.ConstraintLayout
             android:id="@+id/calendarIconContainer"
             android:layout_width="120dp"
@@ -29,73 +29,16 @@
             app:layout_constraintStart_toStartOf="parent"
             app:layout_constraintTop_toTopOf="parent">
 
-            <!-- Top Left Ring/Peg -->
-            <View
-                android:id="@+id/pegLeft"
-                android:layout_width="8dp"
-                android:layout_height="20dp"
-                android:layout_marginStart="30dp"
-                android:background="@drawable/bg_calendar_peg"
-                android:elevation="8dp"
-                app:layout_constraintStart_toStartOf="parent"
-                app:layout_constraintTop_toTopOf="parent" />
-
-            <!-- Top Right Ring/Peg -->
-            <View
-                android:id="@+id/pegRight"
-                android:layout_width="8dp"
-                android:layout_height="20dp"
-                android:layout_marginEnd="30dp"
-                android:background="@drawable/bg_calendar_peg"
-                android:elevation="8dp"
-                app:layout_constraintEnd_toEndOf="parent"
-                app:layout_constraintTop_toTopOf="parent" />
-
-            <!-- Main White Calendar Card -->
-            <com.google.android.material.card.MaterialCardView
-                android:id="@+id/calendarCard"
-                android:layout_width="120dp"
-                android:layout_height="120dp"
-                android:layout_marginTop="8dp"
-                app:cardBackgroundColor="@color/white"
-                app:cardCornerRadius="22dp"
-                app:cardElevation="6dp"
-                app:strokeWidth="0dp"
-                app:layout_constraintBottom_toBottomOf="parent"
-                app:layout_constraintEnd_toEndOf="parent"
-                app:layout_constraintStart_toStartOf="parent"
-                app:layout_constraintTop_toTopOf="parent">
-
-                <RelativeLayout
-                    android:layout_width="match_parent"
-                    android:layout_height="match_parent">
-
-                    <!-- Gradient Header Band inside Calendar -->
-                    <View
-                        android:layout_width="match_parent"
-                        android:layout_height="45dp"
-                        android:background="@drawable/bg_calendar_header_gradient" />
-
-                    <!-- Letter F in Calendar -->
-                    <TextView
-                        android:layout_width="wrap_content"
-                        android:layout_height="wrap_content"
-                        android:layout_centerInParent="true"
-                        android:layout_marginTop="10dp"
-                        android:text="@string/calendar_f"
-                        android:textColor="#25234D"
-                        android:textSize="44sp"
-                        android:textStyle="bold" />
-
-                </RelativeLayout>
-
-            </com.google.android.material.card.MaterialCardView>
+            <ImageView
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:src="@drawable/agenfreeicon"/>
 
         </androidx.constraintlayout.widget.ConstraintLayout>
 
     </androidx.constraintlayout.widget.ConstraintLayout>
 
-    <!-- Main Content Section (White Lower Area) -->
+<!-- corpo -->
     <androidx.constraintlayout.widget.ConstraintLayout
         android:id="@+id/contentLayout"
         android:layout_width="match_parent"
@@ -111,7 +54,7 @@
         app:layout_constraintStart_toStartOf="parent"
         app:layout_constraintTop_toBottomOf="@id/headerLayout">
 
-        <!-- Title: AgenFREE -->
+<!--    Titulo -->
         <LinearLayout
             android:id="@+id/titleLayout"
             android:layout_width="wrap_content"
@@ -123,7 +66,7 @@
             <TextView
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:text="@string/first_access_title_agen"
+                android:text="@string/geral_title_agen"
                 android:textColor="#25234D"
                 android:textSize="36sp"
                 android:textStyle="italic" />
@@ -131,14 +74,14 @@
             <TextView
                 android:layout_width="wrap_content"
                 android:layout_height="wrap_content"
-                android:text="@string/first_access_title_free"
+                android:text="@string/geral_title_free"
                 android:textColor="#25234D"
                 android:textSize="36sp"
                 android:textStyle="bold|italic" />
 
         </LinearLayout>
 
-        <!-- Subtitle -->
+<!--    Subititulo -->
         <TextView
             android:id="@+id/subtitleTxt"
             android:layout_width="0dp"
@@ -153,7 +96,7 @@
             app:layout_constraintStart_toStartOf="parent"
             app:layout_constraintTop_toBottomOf="@id/titleLayout" />
 
-        <!-- Vertical Container for Centered Option Buttons -->
+<!--    Área com os botões de login e cadastro -->
         <LinearLayout
             android:id="@+id/optionsContainer"
             android:layout_width="match_parent"
@@ -167,7 +110,7 @@
             app:layout_constraintStart_toStartOf="parent"
             app:layout_constraintTop_toBottomOf="@id/subtitleTxt">
 
-            <!-- Section 1: Login -->
+<!--        Login -->
             <TextView
                 android:id="@+id/hasAccountTxt"
                 android:layout_width="wrap_content"
@@ -201,12 +144,12 @@
 
             </com.google.android.material.card.MaterialCardView>
 
-            <!-- Spacing between section 1 and 2 -->
+<!--        Espaçamento -->
             <Space
                 android:layout_width="match_parent"
                 android:layout_height="24dp" />
 
-            <!-- Section 2: Cadastre-se -->
+<!--        Cadastre-se -->
             <TextView
                 android:id="@+id/firstTimeTxt"
                 android:layout_width="wrap_content"

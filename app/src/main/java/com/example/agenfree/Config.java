@@ -31,6 +31,7 @@ public class Config extends AppCompatActivity {
             if (AppData.getInstance().fakeToken == true) {
                 Intent intent = new Intent(Config.this, ProfileEdit.class);
                 startActivity(intent);
+                finish();
             } else {
                 Intent intent = new Intent(Config.this, Login.class);
                 startActivity(intent);

@@ -37,6 +37,7 @@ public class Login extends AppCompatActivity {
         binding.loginBtn.setOnClickListener(v -> {
             Intent intent = new Intent(Login.this, MainActivity.class);
             AppData.getInstance().fakeToken = true;
+            AppData.getInstance().freelancer = true;
             startActivity(intent);
             finish();
         });

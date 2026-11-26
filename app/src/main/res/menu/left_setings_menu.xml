@@ -1,15 +1,16 @@
 <?xml version="1.0" encoding="utf-8"?>
 <menu xmlns:android="http://schemas.android.com/apk/res/android">
 
-    <item
-        android:id="@+id/nav_myService"
-        android:title="Meu serviço"
-        android:icon="@android:drawable/ic_menu_myplaces"/>
+    <group android:checkableBehavior="single">
+        <item
+            android:id="@+id/nav_myService"
+            android:icon="@drawable/ic_service"
+            android:title="Meu serviço" />
 
-    <item
-        android:id="@+id/nav_config"
-        android:title="Configurações"
-        android:icon="@android:drawable/ic_menu_preferences"/>
-
+        <item
+            android:id="@+id/nav_config"
+            android:icon="@drawable/ic_menu"
+            android:title="Configurações" />
+    </group>
 
 </menu>

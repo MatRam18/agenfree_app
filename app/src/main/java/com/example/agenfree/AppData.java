@@ -6,6 +6,7 @@ public class AppData {
     private static AppData instance;
 
     public boolean fakeToken = false;
+    public boolean freelancer = true;
 
     private AppData() {}
 

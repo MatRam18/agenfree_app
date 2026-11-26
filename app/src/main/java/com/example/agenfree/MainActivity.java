@@ -2,6 +2,7 @@ package com.example.agenfree;
 
 import android.os.Bundle;
 import android.content.Intent;
+import android.view.View;
 
 import androidx.appcompat.app.AppCompatActivity;
 import androidx.appcompat.app.ActionBarDrawerToggle;
@@ -32,7 +33,7 @@ public class MainActivity extends AppCompatActivity {
         initNavigations();
         initDrawer();
 
-        if(AppData.getInstance().fakeToken == false){
+        if (AppData.getInstance().fakeToken == false) {
             Intent intent = new Intent(MainActivity.this, FirstAccess.class);
             startActivity(intent);
             finish();
@@ -40,16 +41,20 @@ public class MainActivity extends AppCompatActivity {
 
         // Clica no perfil do usuário e muda de Activity
         binding.profileBtn.setOnClickListener(v -> {
-
             if (AppData.getInstance().fakeToken == true) {
                 Intent intent = new Intent(MainActivity.this, Profile.class);
                 startActivity(intent);
-
             } else {
                 Intent intent = new Intent(MainActivity.this, Login.class);
                 startActivity(intent);
             }
         });
+    }
+
+    @Override
+    protected void onResume() {
+        super.onResume();
+        updateDrawerVisibility();
     }
 
     // Configuração da navegação inferior
@@ -83,20 +88,41 @@ public class MainActivity extends AppCompatActivity {
         binding.drawerLayout.addDrawerListener(toggle);
         toggle.syncState();
 
-
-        // Navegação do Drawer
-        binding.navigationView.setNavigationItemSelectedListener(item -> {
-            int id = item.getItemId();
-            if (id == R.id.nav_myService) {
-                Intent intent = new Intent(MainActivity.this, MyService.class);
-                startActivity(intent);
-            } else if (id == R.id.nav_config) {
-                Intent intent = new Intent(MainActivity.this, Config.class);
-                startActivity(intent);
+        // Configura os cliques dos botões estilizados no menu lateral
+        View headerView = binding.navigationView.getHeaderView(0);
+        if (headerView != null) {
+            View btnMyService = headerView.findViewById(R.id.btnNavMyService);
+            if (btnMyService != null) {
+                btnMyService.setOnClickListener(v -> {
+                    binding.drawerLayout.closeDrawer(GravityCompat.START);
+                    Intent intent = new Intent(MainActivity.this, MyService.class);
+                    startActivity(intent);
+                });
             }
-            binding.drawerLayout.closeDrawer(GravityCompat.START);
-            return true;
-        });
+
+            View btnConfig = headerView.findViewById(R.id.btnNavConfig);
+            if (btnConfig != null) {
+                btnConfig.setOnClickListener(v -> {
+                    binding.drawerLayout.closeDrawer(GravityCompat.START);
+                    Intent intent = new Intent(MainActivity.this, Config.class);
+                    startActivity(intent);
+                });
+            }
+        }
+
+        updateDrawerVisibility();
+    }
+
+    private void updateDrawerVisibility() {
+        if (binding != null && binding.navigationView != null) {
+            View headerView = binding.navigationView.getHeaderView(0);
+            if (headerView != null) {
+                View btnMyService = headerView.findViewById(R.id.btnNavMyService);
+                if (btnMyService != null) {
+                    boolean isFreelancer = AppData.getInstance().freelancer;
+                    btnMyService.setVisibility(isFreelancer ? View.VISIBLE : View.GONE);
+                }
+            }
+        }
     }
 }
-
