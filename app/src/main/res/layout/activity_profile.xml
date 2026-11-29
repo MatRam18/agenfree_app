@@ -115,49 +115,58 @@
                 android:padding="16dp">
 
                 <TextView
-                    android:id="@+id/txtNomeCompleto"
+                    android:id="@+id/txtCompletName"
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:layout_marginBottom="8dp"
-                    android:text="Nome Completo: João da Silva"
+                    android:text=""
                     android:textColor="#120A23"
                     android:textSize="15sp"
                     android:textStyle="bold" />
 
                 <TextView
-                    android:id="@+id/txtDataNascimento"
+                    android:id="@+id/txtPhone"
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:layout_marginBottom="8dp"
-                    android:text="Data de Nascimento: 15/05/1995"
+                    android:text=""
                     android:textColor="#444444"
                     android:textSize="14sp" />
 
                 <TextView
-                    android:id="@+id/txtTelefone"
+                    android:id="@+id/experienceYearTxt"
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:layout_marginBottom="8dp"
-                    android:text="Telefone de Contato: (11) 99999-9999"
+                    android:text=""
                     android:textColor="#444444"
                     android:textSize="14sp" />
 
                 <TextView
-                    android:id="@+id/txtAnosExperiencia"
+                    android:id="@+id/cityProfileTxt"
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:layout_marginBottom="8dp"
-                    android:text="Anos de Experiência: 5 anos"
+                    android:text=""
+                    android:textColor="#444444"
+                    android:textSize="14sp" />
+
+                <TextView
+                    android:id="@+id/stateProfileTxt"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:layout_marginBottom="8dp"
+                    android:text=""
                     android:textColor="#444444"
                     android:textSize="14sp" />
 
                 <!-- Botão Ver Instagram -->
                 <com.google.android.material.button.MaterialButton
-                    android:id="@+id/btnVerInstagram"
+                    android:id="@+id/instagramBtn"
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:layout_marginTop="4dp"
-                    android:text="Ver Instagram"
+                    android:text=""
                     android:textColor="@color/white"
                     android:textSize="14sp"
                     android:textStyle="bold"
@@ -166,11 +175,11 @@
 
                 <!-- Botão Conversar via WhatsApp -->
                 <com.google.android.material.button.MaterialButton
-                    android:id="@+id/btnConversarWhatsApp"
+                    android:id="@+id/whatsAppBtn"
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:layout_marginTop="4dp"
-                    android:text="Conversar via WhatsApp"
+                    android:text=""
                     android:textColor="@color/white"
                     android:textSize="14sp"
                     android:textStyle="bold"
@@ -183,7 +192,7 @@
 
         <!-- Card Biografia -->
         <com.google.android.material.card.MaterialCardView
-            android:id="@+id/cardBiografia"
+            android:id="@+id/descriptionCard"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginStart="20dp"
@@ -212,11 +221,12 @@
                     android:textStyle="bold" />
 
                 <TextView
+                    android:id="@+id/descriptionTxt"
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:layout_marginTop="10dp"
                     android:lineSpacingExtra="4dp"
-                    android:text="Texto resumo das atividades, história e demais pontos de interesse que o usuário queira colocar."
+                    android:text=""
                     android:textColor="#DDDDDD"
                     android:textSize="14sp" />
 
@@ -226,7 +236,7 @@
 
         <!-- Seção Serviços -->
         <LinearLayout
-            android:id="@+id/layoutServicos"
+            android:id="@+id/serviceProfileLayout"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
             android:layout_marginStart="20dp"
@@ -235,7 +245,7 @@
             android:orientation="vertical"
             app:layout_constraintEnd_toEndOf="parent"
             app:layout_constraintStart_toStartOf="parent"
-            app:layout_constraintTop_toBottomOf="@id/cardBiografia">
+            app:layout_constraintTop_toBottomOf="@id/descriptionCard">
 
             <!-- Cabeçalho Serviços -->
             <RelativeLayout

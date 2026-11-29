@@ -555,24 +555,43 @@
             </LinearLayout>
 
             <!-- Botão cadastrar -->
+<!--            <com.google.android.material.button.MaterialButton-->
+<!--                android:id="@+id/logonBtn"-->
+<!--                android:layout_width="match_parent"-->
+<!--                android:layout_height="48dp"-->
+<!--                android:layout_marginHorizontal="20dp"-->
+<!--                android:layout_marginTop="30dp"-->
+<!--                android:text="Cadastrar"-->
+<!--                android:textColor="@android:color/white"-->
+<!--                android:textSize="14sp"-->
+<!--                android:textAllCaps="false"-->
+<!--                android:elevation="6dp"-->
+<!--                app:cornerRadius="16dp"-->
+<!--                app:backgroundTint="#7778D9"-->
+<!--                app:icon="@drawable/ic_arrow_right"-->
+<!--                app:iconGravity="end"-->
+<!--                app:iconTint="#25234D"-->
+<!--                app:iconSize="20dp"-->
+<!--                app:iconPadding="0dp" />-->
             <com.google.android.material.button.MaterialButton
                 android:id="@+id/logonBtn"
                 android:layout_width="match_parent"
                 android:layout_height="48dp"
                 android:layout_marginHorizontal="20dp"
-                android:layout_marginTop="30dp"
-                android:text="Cadastrar"
+                android:layout_marginTop="10dp"
+                android:text="@string/logon_button_txt"
                 android:textColor="@android:color/white"
                 android:textSize="14sp"
                 android:textAllCaps="false"
                 android:elevation="6dp"
                 app:cornerRadius="16dp"
-                app:backgroundTint="#7778D9"
+                app:backgroundTint="@null"
                 app:icon="@drawable/ic_arrow_right"
                 app:iconGravity="end"
                 app:iconTint="#25234D"
                 app:iconSize="20dp"
-                app:iconPadding="0dp" />
+                app:iconPadding="0dp"
+                android:background="@drawable/bg_confirmation_button" />
 
         </LinearLayout>
 

@@ -8,7 +8,9 @@ import androidx.core.view.ViewCompat;
 import androidx.core.view.WindowCompat;
 import androidx.core.view.WindowInsetsCompat;
 
+import com.example.agenfree.database.SessionManager;
 import com.example.agenfree.databinding.ActivityConfigBinding;
+import com.google.android.material.dialog.MaterialAlertDialogBuilder;
 
 public class Config extends AppCompatActivity {
 
@@ -28,24 +30,24 @@ public class Config extends AppCompatActivity {
 
 //        ir para pagina de editar perfil
         binding.profileEditBtn.setOnClickListener(v -> {
-            if (AppData.getInstance().fakeToken == true) {
-                Intent intent = new Intent(Config.this, ProfileEdit.class);
-                startActivity(intent);
-                finish();
-            } else {
-                Intent intent = new Intent(Config.this, Login.class);
-                startActivity(intent);
-                finish();
-            }
-        });
-
-//        Realizar o log out
-        binding.logoutBtn.setOnClickListener(v -> {
-            Intent intent = new Intent(Config.this, FirstAccess.class);
-            intent.setFlags(Intent.FLAG_ACTIVITY_NEW_TASK | Intent.FLAG_ACTIVITY_CLEAR_TASK);
-            AppData.getInstance().fakeToken = false;
+            Intent intent = new Intent(Config.this, ProfileEdit.class);
             startActivity(intent);
             finish();
         });
+
+//        Realizar o log out com confirmação
+        binding.logoutBtn.setOnClickListener(v -> new MaterialAlertDialogBuilder(this)
+                .setTitle(R.string.config_logout_dialog_title)
+                .setMessage(R.string.config_logout_dialog_msg)
+                .setPositiveButton(R.string.config_logout_dialog_positive, (dialog, which) -> {
+                    SessionManager.clearSession(this);
+                    Intent intent = new Intent(Config.this, FirstAccess.class);
+                    intent.setFlags(Intent.FLAG_ACTIVITY_NEW_TASK | Intent.FLAG_ACTIVITY_CLEAR_TASK);
+
+                    startActivity(intent);
+                    finish();
+                })
+                .setNegativeButton(R.string.config_logout_dialog_negative, null)
+                .show());
     }
 }

@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="24"
+    android:viewportHeight="24">
+
+    <!-- Seta apontando para baixo e esquerda ↙ -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M18,6L7.83,16.17H15V18H5V8h1.83v7.17L16.59,4.59L18,6z"/>
+</vector>

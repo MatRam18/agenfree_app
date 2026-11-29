@@ -3,7 +3,7 @@
     <!-- TODO: Remove or change this placeholder text -->
     <string name="hello_blank_fragment">Hello blank fragment</string>
 
-    <!--    Geral-->
+<!--    Geral-->
     <string name="drawer_open">Abrir menu</string>
     <string name="drawer_close">Fechar menu</string>
     <string name="dummy_button">Dummy Button</string>
@@ -16,23 +16,91 @@
     <string name="geral_title_agen">Agen</string>
     <string name="geral_title_free">FREE</string>
 
-    <!--    Home-->
+<!--    Home-->
     <string name="home_welcome_text">Bem vindo,</string>
     <string name="home_welcome_message">Aqui você encontra os melhores serviços da sua região!</string>
     <string name="home_search_title">Pesquisar…</string>
     <string name="home_main_txt">Conheça os freelancers \nda semana!</string>
     <string name="home_more_btn">Veja Mais!</string>
 
-    <!--    Login-->
+<!--    Login-->
     <string name="login_app_name">AgenFREE</string>
     <string name="login_text">É aqui aonde o cliente Agenda, e o Free resolve!</string>
     <string name="login_forgot_password">Esqueci a senha!</string>
     <string name="login_button_txt">Login</string>
     <string name="login_other_login">Acesse com uma conta usando:</string>
 
-    <!--    First Access -->
+<!--    First Access -->
     <string name="first_access_has_account">Possui uma conta?</string>
     <string name="first_access_login">login</string>
     <string name="first_access_first_time">Primeiro acesso?</string>
     <string name="first_access_register">cadastre-se</string>
+
+<!--    Logon -->
+    <string name="logon_button_txt">Cadastrar</string>
+
+    <!--    Calendar -->
+    <string name="calendar_title">Agendamento!</string>
+    <string name="calendar_subtitle">Quais atendimentos estão previstos no seu calendário? Dê uma olhada!</string>
+    <string name="calendar_overview_title">Visão Geral</string>
+    <string name="calendar_services_week_label">Serviços da semana</string>
+    <string name="calendar_services_month_label">Serviços do mês</string>
+    <string name="calendar_scheduled_services_title">Serviços Agendados</string>
+    <string name="notification_desc">Notificações</string>
+    <string name="calendar_prev_month">Mês anterior</string>
+    <string name="calendar_next_month">Próximo mês</string>
+    <string name="calendar_expand_desc">Expandir ou recolher serviços agendados</string>
+    <string name="day_sun">DOM</string>
+    <string name="day_mon">SEG</string>
+    <string name="day_tue">TER</string>
+    <string name="day_wed">QUA</string>
+    <string name="day_thu">QUI</string>
+    <string name="day_fri">SEX</string>
+    <string name="day_sat">SAB</string>
+
+<!--    Service details -->
+    <string name="service_avaliation">Avaliações</string>
+    <string name="service_description_title">Descrição:</string>
+    <string name="service_data">Horário de serviço:</string>
+    <string name="service_price">Preço do serviço:</string>
+    <string name="service_freelancer_profile">Freelancer:</string>
+    <string name="service_day">Dias:</string>
+    <string name="service_hour">Horários:</string>
+    <string name="confirmation_service">Agendar serviço</string>
+
+<!--    Search -->
+    <string name="search_title">Pesquisar</string>
+    <string name="search_hint">Pesquisar serviços…</string>
+    <string name="search_no_results">Nenhum serviço encontrado</string>
+
+<!--    Service confirmation -->
+    <string name="cfm_agender_title">Agendamento</string>
+    <string name="cfm_agender_subtitle">Escolha a localização e a data do seu atendimento.</string>
+
+<!--    My Service -->
+    <string name="my_service_title">Meus Serviços</string>
+    <string name="my_service_subtitle">Gerencie seus serviços cadastrados ou adicione novos atendimentos.</string>
+    <string name="my_service_create_title">Criar Novo Serviço</string>
+    <string name="my_service_create_desc">Cadastre um novo serviço para disponibilizar aos clientes.</string>
+    <string name="my_service_edit_title">Editar Serviço</string>
+    <string name="my_service_edit_desc">Modifique informações, preços ou horários dos serviços existentes.</string>
+    <string name="service_icon_desc">Ícone de serviço</string>
+    <string name="edit_icon_desc">Ícone de edição</string>
+    <string name="btn_create_service">Criar Serviço</string>
+    <string name="btn_edit_service">Editar Serviço</string>
+
+<!--    Config -->
+    <string name="config_title">Configurações</string>
+    <string name="config_subtitle">Gerencie as configurações da sua conta e preferências.</string>
+    <string name="config_edit_profile">Editar Perfil</string>
+    <string name="config_edit_profile_exp">Atualize seus dados pessoais e informações de cadastro.</string>
+    <string name="config_edit_profile_btn">Editar Perfil</string>
+    <string name="config_logout_title">Sair da conta</string>
+    <string name="config_logout_exp">Encerre sua sessão atual com segurança.</string>
+    <string name="config_logout_btn">Sair da conta</string>
+    <string name="config_logout_dialog_title">Sair da conta?</string>
+    <string name="config_logout_dialog_msg">Tem certeza que deseja sair da sua conta?</string>
+    <string name="config_logout_dialog_positive">Sair</string>
+    <string name="config_logout_dialog_negative">Cancelar</string>
+
 </resources>

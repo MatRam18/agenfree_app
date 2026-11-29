@@ -59,6 +59,19 @@
                 android:layout_height="1dp"
                 android:layout_weight="1" />
 
+<!--        Botão de notificação -->
+<!--            <ImageView-->
+<!--                android:id="@+id/notificationBtn"-->
+<!--                android:layout_width="40dp"-->
+<!--                android:layout_height="40dp"-->
+<!--                android:layout_gravity="center_vertical"-->
+<!--                android:layout_marginEnd="12dp"-->
+<!--                android:clickable="true"-->
+<!--                android:focusable="true"-->
+<!--                android:padding="6dp"-->
+<!--                android:scaleType="centerInside"-->
+<!--                android:src="@drawable/ic_notification"-->
+<!--                android:contentDescription="@string/notification_desc" />-->
 
 <!--        Avatar do usuário -->
             <com.google.android.material.card.MaterialCardView
@@ -133,12 +146,11 @@
     </androidx.constraintlayout.widget.ConstraintLayout>
 
 <!-- Menu lateral -->
-    <com.google.android.material.navigation.NavigationView
+    <include
         android:id="@+id/navigation_view"
+        layout="@layout/nav_header_main"
         android:layout_width="280dp"
         android:layout_height="match_parent"
-        android:layout_gravity="start"
-        android:background="@color/white"
-        app:headerLayout="@layout/nav_header_main" />
+        android:layout_gravity="start" />
 
 </androidx.drawerlayout.widget.DrawerLayout>

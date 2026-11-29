@@ -195,7 +195,7 @@
             app:iconTint="#25234D"
             app:iconSize="20dp"
             app:iconPadding="0dp"
-            android:background="@drawable/bg_login_button" />
+            android:background="@drawable/bg_confirmation_button" />
 
 
 <!--    Botões de login social -->

@@ -29,7 +29,28 @@ public class ServiceDetails extends AppCompatActivity {
             return insets;
         });
 
-        binding.btnConfirmation.setOnClickListener(v -> {
+        binding.avaliationScore.setText("4.9");
+        binding.numberAvaliation.setText("257");
+        binding.serviceDescription.setText("Lorem ipsum dolor sit amet, consectetur adipiscing elit. " +
+                "Mauris sed odio vel enim facilisis vehicula. Nullam ultricies congue enim, eu porta " +
+                "augue vestibulum eget. Etiam vehicula augue sit amet vulputate laoreet. " +
+                "Nullam vel efficitur lectus. Morbi quis maximus dui. " +
+                "Pellentesque sed sem id sem aliquam sagittis. Quisque felis ex, sagittis eu urna eu, sollicitudin" +
+                " iaculis nunc. Proin in vulputate neque. Duis aliquet sed magna id" +
+                " tincidunt. Nunc egestas ante orci, a molestie sem malesuada a.");
+
+        binding.serviceDay.append("Segunda a Sexta");
+        binding.serviceHour.append("10:00 as 19:00");
+        binding.servicePrice.setText("A combinar");
+        binding.serviceProfile.setText("João Da Silva");
+        binding.serviceProfile.setOnClickListener( v -> {
+            Intent intent = new Intent(ServiceDetails.this, Profile.class);
+            AppData.getInstance().viewFreelancer = true;
+            startActivity(intent);
+
+        });
+
+        binding.confirmationBtn.setOnClickListener(v -> {
             Intent intent = new Intent(ServiceDetails.this, ServiceConfirmation.class);
             startActivity(intent);
         });
